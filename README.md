@@ -1328,6 +1328,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [OpenP7M](https://openp7m.com/en/) — Opens PDFs inside P7M containers and supported Italian FatturaPA FPR12/FPA12 invoices in the browser. **Limited free · full previews are watermarked; single-file export costs €1.99; batch processing needs an account; local integrity checks do not validate certificate trust, revocation or legal signature validity.**
 
 - [PDFsam Basic](https://www.pdfsam.org) — Free and open-source desktop app to split, merge, rotate and encrypt PDFs; files never leave your computer. **Free · Open source · Local/offline · AGPL. PDFsam Visual is a separate 14-day trial and excluded.**
+- [Leafable](https://hidaydream.cloud/leafable/en/?utm_source=github_awesome_tools_4) — Windows PDF app for merging, reordering and compressing documents through a thumbnail sidebar. **Free · Local/offline · Windows 10/11.**
 
 ### OCR and document scanning
 <!-- verified: 2026-10-16 -->
