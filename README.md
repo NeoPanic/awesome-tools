@@ -915,6 +915,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Hurricane Electric Free DNS](https://dns.he.net) — Free authoritative DNS hosting with full record support and strong IPv6 coverage. **Free · Free account required.**
 - [DuckDNS](https://www.duckdns.org) — Free dynamic DNS service that points a chosen subdomain at your changing IP address. **Free · Sponsor-funded, no paid plan.**
 - [is-a.dev](https://is-a.dev) — Free subdomain service for developers; claim a name by opening a GitHub pull request. **Free · Promised to stay free; DNS hosting included.**
+- [12happy](https://www.12hpy.com/?utm_source=neopanic-awesome-tools&utm_medium=github-list) — Monitors websites, APIs and servers (HTTP, keyword, ping, TCP) with email, Slack and Telegram alerts and public status pages. **Free tier · 50 monitors on 5-minute checks, 1 status page.**
 
 ### Email marketing, CRM and customer support
 
