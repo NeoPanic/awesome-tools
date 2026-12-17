@@ -1394,6 +1394,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Calculator.net](https://www.calculator.net) — Roughly 200 free online calculators covering finance, health, math and more, with no registration required. **Free · Ad-supported.**
 - [Epoch Converter](https://www.epochconverter.com) — Converts Unix timestamps to human dates and back with JavaScript in your browser, plus dozens of other date formats. **Free · Uses your computer's clock; client-side.**
 - [Telegram Sponsorship CPM Calculator](https://thinkpad2050.github.io/telegram-sponsorship-cpm-calculator/) — Compares Telegram channel sponsorship quotes with median views from recent comparable posts and estimates CPM. **Free · Open source · MIT · Browser-only.**
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Clinical and nutrition reference directory in 15 languages with 41 free health calculators (16 core web tools plus 37 callable via zero-auth Remote MCP) and 5 SKILL.md agent skills. **Free · CC BY 4.0 docs & zero-auth MCP; web portal is ad-supported.**
 
 ### Developer web utilities
 <!-- verified: 2026-10-16 -->
