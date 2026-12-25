@@ -1326,6 +1326,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [PDF2Go](https://www.pdf2go.com/) — Online converter and editor for merging, splitting, compressing, rotating and protecting PDFs. **Free tier · file-size and processing limits.**
 - [GorillaPDF](https://www.gorillapdf.com/) — Browser tools for compressing, converting, splitting and protecting PDF files. **Limited free · daily limits on some operations.**
 - [Smallpdf](https://smallpdf.com/) — Polished web suite for compressing, converting, signing and editing PDFs. **Free tier · daily usage limits.**
+- [Matlack](https://matlack.io/) — Sign, merge, split or edit PDFs in the browser, and send proposals or PDFs for signature with a Matlack account. **Free tier · browser PDF tools work without an account.**
 - [PDF Arranger](https://github.com/pdfarranger/pdfarranger) — Drag-and-drop desktop app for reordering, rotating, cropping and merging PDF pages. **Open source · Local/offline.**
 - [OpenP7M](https://openp7m.com/en/) — Opens PDFs inside P7M containers and supported Italian FatturaPA FPR12/FPA12 invoices in the browser. **Limited free · full previews are watermarked; single-file export costs €1.99; batch processing needs an account; local integrity checks do not validate certificate trust, revocation or legal signature validity.**
 
